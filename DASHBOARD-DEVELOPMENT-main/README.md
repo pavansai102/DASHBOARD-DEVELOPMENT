@@ -2,9 +2,7 @@
 
 *COMPANY *: CODTECH IT SOLUTIONS
 
-*NAME *: Yogesh S
-
-*INTERN ID *: CTIS3967
+*NAME *: Venkata sai pavan
 
 *DOMAIN *: Data Analysis
 
@@ -112,9 +110,3 @@ Regional performance varies significantly across states
 🚀 Conclusion
 
 This dashboard provides a clear, data-driven overview of business performance and helps stakeholders make informed decisions related to sales strategy, product focus, and regional planning.
-
-👤 Author
-
-Yogesh S
-
-Aspiring Data Analyst | Power BI | Data Analytics
